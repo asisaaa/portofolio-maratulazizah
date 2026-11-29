@@ -1,0 +1,20 @@
+{
+  "name": "portofolio-maratul-azizah",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "vercel:login": "npx --yes vercel@latest login",
+    "predeploy": "npm run build",
+    "deploy": "npx --yes vercel@latest deploy --prod"
+  },
+  "devDependencies": {
+    "vite": "8.4.0"
+  }
+}
